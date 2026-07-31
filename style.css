@@ -1,0 +1,91 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.item {
+    display: none;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    overflow: hidden; /* Adiciona overflow hidden para evitar que o conteúdo transborde */
+    background: var(--background);
+    
+
+}
+
+.item.active {
+    display: block;
+}
+
+.item .title {
+    font-size: var(--font-size);
+    color: var(--color);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif ;
+    font-weight: bold;
+    letter-spacing: var(--letter-spacing);
+    text-transform: uppercase;
+
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.item .elemento {
+    width: 60%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 3;
+    }
+
+.item .elemento2 {
+    width: 65%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    }
+
+
+.item .produto {
+    z-index: 2;
+    width: 450px;
+    position: relative;
+}
+
+.item .produto-wrapper {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    display: inline-block;
+}
+
+.item .produto-wrapper::after {
+    content: '';
+    position: absolute;
+    
+    /* Posição da sombra relativa à imagem */
+    bottom: -110px;       
+    left: 50%;
+    transform: translateX(-50%); 
+    
+    /* Tamanho da sombra */
+    width: 87%;          
+    height: 40px;       
+    
+    /* Estilo da sombra */
+    background: rgba(0, 0, 0, 0.356); 
+    border-radius: 50%;              
+    filter: blur(10px);              
+    
+    z-index: 1; /* Fica atrás da imagem */
+}
