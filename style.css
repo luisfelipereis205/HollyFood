@@ -89,3 +89,24 @@
     
     z-index: 1; /* Fica atrás da imagem */
 }
+
+.item .specificshadow::after {
+content: '';
+    position: absolute;
+    
+    /* Posição da sombra relativa à imagem */
+    bottom: -100px;       
+    left: 45%;
+    transform: translateX(-50%); 
+    
+    /* Tamanho da sombra */
+    width: 26%;          
+    height: 40px;       
+    
+    /* Estilo da sombra */
+    background: rgba(0, 0, 0, 0.356); 
+    border-radius: 50%;              
+    filter: blur(14px);              
+    
+    z-index: 1; /* Fica atrás da imagem */
+}
