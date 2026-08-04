@@ -111,9 +111,6 @@ content: '';
     z-index: 1; /* Fica atrás da imagem */
 }
 
-.arrow {
-    
-}
 
 #prev, #next {
     position: absolute;
@@ -143,4 +140,18 @@ content: '';
 
 #next {
     right: 30px;
+}
+
+@keyframes toActive {
+    from {
+        top: 100%;
+    }
+}
+
+.item.active img.elemento{
+    animation: toActive 0.5s ease-in-out 1;
+}
+
+.item.active .title{
+    animation: toActive 0.5s ease-in-out 1;
 }
